@@ -1,0 +1,20 @@
+*
+!copying.txt
+!data
+!web
+
+# May not be passed on, see copying.txt
+data/default.ttf
+data/title.ttf
+data/songs/bangbang
+data/songs/defy
+data/songs/twibmpg
+web/tests/fixtures-local
+
+web/node_modules
+web/dist
+web/dist-local
+web/dist-test
+web/test-results
+web/playwright-report
+**/.DS_Store

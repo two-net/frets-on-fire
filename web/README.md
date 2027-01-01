@@ -14,6 +14,16 @@ Needs Node 22 or later.
 
 `dist/` works from any static web server, in any folder. Sound and WebGL need `https://` or `localhost`.
 
+### As a container
+
+Pushing a tag like `web-1.0.0` makes `.github/workflows/ci.yml` test the game and publish it as
+`ghcr.io/<owner>/<repository>:1.0.0` and `:latest`, for x86 and ARM servers. Its source link goes to that tag.
+
+    docker run -d -p 8080:8080 ghcr.io/two-net/frets-on-fire
+
+The web server in it speaks plain HTTP on port 8080, so put something in front that adds HTTPS.
+To build it yourself, see the first lines of `Dockerfile`.
+
 ## What may be published
 
 `../copying.txt` does not allow *Bang Bang, Mystery Man*, *Defy The Machine* and *This Week I've Been Mostly
