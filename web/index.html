@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Frets on Fire</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="description" content="Play the guitar with your keyboard. The classic rhythm game, in your browser." />
+    <meta name="theme-color" content="#330000" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <canvas id="game" tabindex="0" aria-label="Frets on Fire"></canvas>
+    <input id="text" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-hidden="true" tabindex="-1" />
+    <button id="back" type="button" aria-label="Back" hidden></button>
+    <nav id="about"><a id="source" hidden>Source code</a> <a href="./copying.txt">Licence</a></nav>
+    <p id="rotate">Turn your phone sideways for a bigger picture.</p>
+    <p id="notice" role="status" hidden></p>
+    <noscript><p>Frets on Fire needs JavaScript.</p></noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

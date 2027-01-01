@@ -1,0 +1,16 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; overscroll-behavior: none; }
+#game { display: block; position: fixed; inset: 0; width: 100%; height: 100%; outline: none; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+/* Where typing goes. The game draws the text itself. 16px keeps phones from zooming in on it. */
+#text { position: fixed; left: 10%; top: 45%; width: 80%; height: 24px; font-size: 16px; opacity: 0; border: 0; padding: 0; pointer-events: none; }
+#notice { position: fixed; inset: 0; margin: auto; width: min(30em, 80%); height: fit-content; text-align: center; color: #ffff80; font: 1.1rem/1.5 Georgia, serif; }
+/* For touch screens, which have no Escape key */
+#back { position: fixed; top: max(8px, env(safe-area-inset-top)); left: max(8px, env(safe-area-inset-left)); width: 48px; height: 48px; padding: 0; border: 0; background: none; }
+#back::before { content: ""; position: absolute; inset: 14px 12px 14px 18px; border: solid #ffff80; border-width: 3px 0 0 3px; transform: rotate(-45deg); width: 15px; height: 15px; }
+#back:active::before { border-color: #ffbf00; }
+#back[hidden] { display: none; }
+#rotate { display: none; position: fixed; left: 0; right: 0; bottom: 12vh; margin: 0; text-align: center; color: #ffff80; font: 1rem/1.5 Georgia, serif; pointer-events: none; }
+@media (pointer: coarse) and (orientation: portrait) { #rotate { display: block; } }
+/* Shown until the game starts, and during the credits */
+#about { position: fixed; right: max(12px, env(safe-area-inset-right)); bottom: max(10px, env(safe-area-inset-bottom)); font: 14px/1.5 Georgia, serif; }
+#about a { color: #ffff80; margin-left: 1em; padding: 6px 0; }
+#about[hidden], #about a[hidden] { display: none; }

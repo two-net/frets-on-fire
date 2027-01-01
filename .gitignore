@@ -1,0 +1,9 @@
+.svn/
+.DS_Store
+
+# copying.txt does not allow these songs to be passed on, and the rights to these fonts are unclear
+/data/songs/bangbang/
+/data/songs/defy/
+/data/songs/twibmpg/
+/data/default.ttf
+/data/title.ttf

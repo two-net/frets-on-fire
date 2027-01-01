@@ -1,0 +1,282 @@
+{
+ "2x": {
+  "file": "2x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "3x": {
+  "file": "3x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "4x": {
+  "file": "4x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "ball1": {
+  "file": "ball1.webp",
+  "width": 109,
+  "height": 106
+ },
+ "ball2": {
+  "file": "ball2.webp",
+  "width": 109,
+  "height": 105
+ },
+ "bar": {
+  "file": "bar.webp",
+  "width": 356,
+  "height": 27
+ },
+ "cassette": {
+  "file": "cassette.webp",
+  "width": 350,
+  "height": 223
+ },
+ "editor": {
+  "file": "editor.webp",
+  "width": 1457,
+  "height": 402
+ },
+ "glow": {
+  "file": "glow.webp",
+  "width": 128,
+  "height": 123
+ },
+ "keyboard": {
+  "file": "keyboard.webp",
+  "width": 958,
+  "height": 272
+ },
+ "left": {
+  "file": "left.webp",
+  "width": 67,
+  "height": 88
+ },
+ "loading": {
+  "file": "loading.webp",
+  "width": 247,
+  "height": 216
+ },
+ "logo": {
+  "file": "logo.webp",
+  "width": 572,
+  "height": 138
+ },
+ "neck": {
+  "file": "neck.webp",
+  "width": 252,
+  "height": 259
+ },
+ "note": {
+  "file": "note.webp",
+  "width": 27,
+  "height": 356
+ },
+ "pose": {
+  "file": "pose.webp",
+  "width": 302,
+  "height": 413
+ },
+ "right": {
+  "file": "right.webp",
+  "width": 67,
+  "height": 88
+ },
+ "stage_audience1": {
+  "file": "stage_audience1.webp",
+  "width": 278,
+  "height": 248
+ },
+ "stage_audience2": {
+  "file": "stage_audience2.webp",
+  "width": 172,
+  "height": 223
+ },
+ "stage_background": {
+  "file": "stage_background.webp",
+  "width": 1496,
+  "height": 438
+ },
+ "stage_bassdrum": {
+  "file": "stage_bassdrum.webp",
+  "width": 91,
+  "height": 94
+ },
+ "stage_drums": {
+  "file": "stage_drums.webp",
+  "width": 294,
+  "height": 218
+ },
+ "stage_light": {
+  "file": "stage_light.webp",
+  "width": 294,
+  "height": 263
+ },
+ "stage_lights1": {
+  "file": "stage_lights1.webp",
+  "width": 241,
+  "height": 135
+ },
+ "stage_lights2": {
+  "file": "stage_lights2.webp",
+  "width": 239,
+  "height": 141
+ },
+ "stage_speaker_cones": {
+  "file": "stage_speaker_cones.webp",
+  "width": 118,
+  "height": 125
+ },
+ "stage_speakers": {
+  "file": "stage_speakers.webp",
+  "width": 213,
+  "height": 179
+ },
+ "star1": {
+  "file": "star1.webp",
+  "width": 114,
+  "height": 109
+ },
+ "star2": {
+  "file": "star2.webp",
+  "width": 113,
+  "height": 109
+ },
+ "string": {
+  "file": "note.webp",
+  "width": 27,
+  "height": 356
+ },
+ "mods/Chilly/flame1": {
+  "file": "mods-Chilly-flame1.webp",
+  "width": 1391,
+  "height": 1022
+ },
+ "mods/Chilly/flame2": {
+  "file": "mods-Chilly-flame2.webp",
+  "width": 1024,
+  "height": 768
+ },
+ "mods/Chilly/logo": {
+  "file": "mods-Chilly-logo.webp",
+  "width": 572,
+  "height": 138
+ },
+ "mods/Chilly/neck": {
+  "file": "mods-Chilly-neck.webp",
+  "width": 194,
+  "height": 267
+ },
+ "mods/LightGraphics/2x": {
+  "file": "2x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "mods/LightGraphics/3x": {
+  "file": "3x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "mods/LightGraphics/4x": {
+  "file": "4x.webp",
+  "width": 112,
+  "height": 117
+ },
+ "mods/LightGraphics/ball1": {
+  "file": "ball1.webp",
+  "width": 109,
+  "height": 106
+ },
+ "mods/LightGraphics/ball2": {
+  "file": "ball2.webp",
+  "width": 109,
+  "height": 105
+ },
+ "mods/LightGraphics/cassette": {
+  "file": "cassette.webp",
+  "width": 350,
+  "height": 223
+ },
+ "mods/LightGraphics/editor": {
+  "file": "editor.webp",
+  "width": 1457,
+  "height": 402
+ },
+ "mods/LightGraphics/flame1": {
+  "file": "mods-LightGraphics-flame1.webp",
+  "width": 1391,
+  "height": 1022
+ },
+ "mods/LightGraphics/flame2": {
+  "file": "mods-LightGraphics-flame2.webp",
+  "width": 1024,
+  "height": 768
+ },
+ "mods/LightGraphics/glow": {
+  "file": "mods-LightGraphics-glow.webp",
+  "width": 406,
+  "height": 334
+ },
+ "mods/LightGraphics/keyboard": {
+  "file": "keyboard.webp",
+  "width": 958,
+  "height": 272
+ },
+ "mods/LightGraphics/left": {
+  "file": "mods-LightGraphics-left.webp",
+  "width": 67,
+  "height": 88
+ },
+ "mods/LightGraphics/loading": {
+  "file": "loading.webp",
+  "width": 247,
+  "height": 216
+ },
+ "mods/LightGraphics/logo": {
+  "file": "mods-LightGraphics-logo.webp",
+  "width": 572,
+  "height": 138
+ },
+ "mods/LightGraphics/neck": {
+  "file": "mods-LightGraphics-neck.webp",
+  "width": 252,
+  "height": 366
+ },
+ "mods/LightGraphics/pose": {
+  "file": "pose.webp",
+  "width": 302,
+  "height": 413
+ },
+ "mods/LightGraphics/right": {
+  "file": "mods-LightGraphics-right.webp",
+  "width": 67,
+  "height": 88
+ },
+ "mods/LightGraphics/star1": {
+  "file": "star1.webp",
+  "width": 114,
+  "height": 109
+ },
+ "mods/LightGraphics/star2": {
+  "file": "star2.webp",
+  "width": 113,
+  "height": 109
+ },
+ "songs/tutorial/esc": {
+  "file": "songs-tutorial-esc.webp",
+  "width": 265,
+  "height": 274
+ },
+ "songs/tutorial/keyboard": {
+  "file": "songs-tutorial-keyboard.webp",
+  "width": 509,
+  "height": 424
+ },
+ "songs/tutorial/pose": {
+  "file": "songs-tutorial-pose.webp",
+  "width": 302,
+  "height": 413
+ }
+}
